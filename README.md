@@ -6,8 +6,8 @@
 
 ## 下载
 
-- [完整短片 MP4](https://github.com/carry-yu-0239/show-ada/releases/download/v1.0.0/OpenAI_Voyager_GPT-Ada.mp4)
-- [高码率母版 MP4](https://github.com/carry-yu-0239/show-ada/releases/download/v1.0.0/OpenAI_Voyager_GPT-Ada_Master.mp4)
-- [可编辑 3D 源工程 ZIP](https://github.com/carry-yu-0239/show-ada/releases/download/v1.0.0/Voyager_Source.zip)
+- [完整短片 MP4](media/OpenAI_Voyager_GPT-Ada.mp4)
+- [高码率母版 MP4](media/OpenAI_Voyager_GPT-Ada_Master.mp4)
+- [可编辑 3D 源工程 ZIP](media/Voyager_Source.zip)
 
 两版视频均为 1920 × 1080、24 fps、48 kHz 立体声。工程包内含渲染、字幕与混音源码，以及素材出处和重建说明。片中的卫星任务为虚构场景。
